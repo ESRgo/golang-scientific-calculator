@@ -1,6 +1,6 @@
 # Parameters
 
-Proposed design. Nothing here is implemented yet.
+Settings are command-line flags, for example `-angle deg`.
 
 ## Settings
 
